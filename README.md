@@ -1,4 +1,4 @@
-# Hi, I'm Luis
+# Hi, I'm Luis Figueroa
 
 I analyze data in Ecuador, with experience in telecom, pharma and financial services. I like results that end in a decision, and I check whether they can be trusted before I recommend one.
 
