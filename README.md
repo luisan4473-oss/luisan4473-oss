@@ -12,7 +12,7 @@ I analyze data in Ecuador, with experience in telecom, pharma and financial serv
 
 **Tools:** Python, pandas, scikit-learn, statsmodels, SciPy, matplotlib, Jupyter, Git
 
-Google Advanced Data Analytics Certificate
+[LinkedIn](https://www.linkedin.com/in/luis-figueroa-240b14271/) · [Google Advanced Data Analytics Certificate](https://www.coursera.org/account/accomplishments/specialization/L8Z91NNDC7IV)
 
 ---
 
